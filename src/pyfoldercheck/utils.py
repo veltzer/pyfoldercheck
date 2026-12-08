@@ -1,10 +1,9 @@
-""" utils.py """
+"""utils.py"""
 
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from collections.abc import Container
-
 
 
 def is_ascii(s: str, exceptions: Container[str]) -> bool:
